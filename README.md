@@ -614,8 +614,6 @@ Browser Automation
 </tr>
 </table>
 
----
-
 ## Education
 
 <table width="100%">
