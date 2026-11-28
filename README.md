@@ -577,16 +577,6 @@ Developed a Node.js minification CLI, reducing source file sizes by up to 50%.
 
 ---
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alraiyan03&amp;bg_color=0B0B1E&amp;color=64D2FF&amp;line=5E5CE6&amp;point=FFFFFF&amp;area=true&amp;area_color=5E5CE6&amp;hide_border=true&amp;custom_title=Development%20Activity" width="100%" alt="GitHub Contribution Activity"/>
-
-</div>
-
----
-
 ## Currently Exploring
 
 <table width="100%">
