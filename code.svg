@@ -18,7 +18,7 @@
 
   <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19">
     <text x="40" y="98" clip-path="url(#c0)"><tspan fill="#FF375F">const</tspan> <tspan fill="#64D2FF">developer</tspan> <tspan fill="#EBEBF5">= {</tspan></text>
-    <text x="63" y="128" clip-path="url(#c1)"><tspan fill="#BF5AF2">name</tspan><tspan fill="#8E8E93">:</tspan> <tspan fill="#30D158">"Al Raiyan"</tspan><tspan fill="#8E8E93">,</tspan></text>
+    <text x="63" y="128" clip-path="url(#c1)"><tspan fill="#BF5AF2">name</tspan><tspan fill="#8E8E93">:</tspan> <tspan fill="#30D158">"Raiyan"</tspan><tspan fill="#8E8E93">,</tspan></text>
     <text x="63" y="158" clip-path="url(#c2)"><tspan fill="#BF5AF2">role</tspan><tspan fill="#8E8E93">:</tspan> <tspan fill="#30D158">"Frontend Developer"</tspan><tspan fill="#8E8E93">,</tspan></text>
     <text x="63" y="188" clip-path="url(#c3)"><tspan fill="#BF5AF2">now</tspan><tspan fill="#8E8E93">:</tspan> <tspan fill="#30D158">"Inglozone · Intern"</tspan><tspan fill="#8E8E93">,</tspan></text>
     <text x="63" y="218" clip-path="url(#c4)"><tspan fill="#BF5AF2">stack</tspan><tspan fill="#8E8E93">: [</tspan><tspan fill="#30D158">"React"</tspan><tspan fill="#8E8E93">,</tspan> <tspan fill="#30D158">"Next.js"</tspan><tspan fill="#8E8E93">,</tspan> <tspan fill="#30D158">"Node.js"</tspan><tspan fill="#8E8E93">],</tspan></text>
