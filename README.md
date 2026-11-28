@@ -539,7 +539,7 @@ Node.js command-line tool for optimizing web application source files.
 <tr>
 <td width="112" align="center" valign="middle">
 
-<img src="./logos/tnega.png" width="76" alt="TNeGA Logo"/>
+<img src="./images.png" width="76" alt="TNeGA Logo"/>
 
 </td>
 <td valign="middle">
