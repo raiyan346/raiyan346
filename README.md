@@ -3,7 +3,7 @@
 <a href="https://www.linkedin.com/in/raiyan-b-73b0082ba/"><img src="https://img.shields.io/badge/LinkedIn-1C1C1E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=64D2FF" alt="LinkedIn"/></a>
 <a href="mailto:alraiyan03@gmail.com"><img src="https://img.shields.io/badge/Email-1C1C1E?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF375F" alt="Email"/></a>
 <a href="https://www.alraiyan.me/raiyan-remue.pdf"><img src="https://img.shields.io/badge/Resume-1C1C1E?style=for-the-badge" alt="Resume"/></a>
-<a href="https://github.com/alraiyan03"><img src="https://img.shields.io/badge/GitHub-1C1C1E?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub"/></a>
+<a href="https://github.com/raiyan346"><img src="https://img.shields.io/badge/GitHub-1C1C1E?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub"/></a>
 
 
 
