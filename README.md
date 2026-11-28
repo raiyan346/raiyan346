@@ -558,7 +558,7 @@ Finger millet crop detection using YOLOv8 segmentation, computer vision and CVAT
 <tr>
 <td width="112" align="center" valign="middle">
 
-<img src="./logos/headers.png" width="96" alt="Headers Software Solutions Logo"/>
+<img src="./1630648217601.jpg" width="96" alt="Headers Software Solutions Logo"/>
 
 </td>
 <td valign="middle">
