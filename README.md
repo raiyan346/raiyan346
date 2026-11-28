@@ -1,4 +1,4 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;height=240&amp;color=0%3A0B0B1E%2C50%3A303A8C%2C100%3A0A84FF&amp;text=Al+Raiyan&amp;fontColor=FFFFFF&amp;fontSize=58&amp;fontAlignY=35&amp;desc=Frontend+Developer+%7C+Building+meaningful+digital+products&amp;descSize=18&amp;descAlignY=58&amp;animation=fadeIn" alt="Al Raiyan, Frontend Developer" width="100%"/>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;height=240&amp;color=0%3A0B0B1E%2C50%3A303A8C%2C100%3A0A84FF&amp;text=Al+Raiyan&amp;fontColor=FFFFFF&amp;fontSize=58&amp;fontAlignY=35&amp;desc=Frontend+Developer+%7C+Building+meaningful+digital+products&amp;descSize=18&amp;descAlignY=58&amp;animation=fadeIn" alt="Raiyan B, Frontend Developer" width="100%"/>
 <a href="https://www.alraiyan.me/"><img src="https://img.shields.io/badge/Portfolio-1C1C1E?style=for-the-badge&amp;logo=safari&amp;logoColor=64D2FF" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/raiyan-b-73b0082ba/"><img src="https://img.shields.io/badge/LinkedIn-1C1C1E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=64D2FF" alt="LinkedIn"/></a>
 <a href="mailto:alraiyan03@gmail.com"><img src="https://img.shields.io/badge/Email-1C1C1E?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF375F" alt="Email"/></a>
@@ -632,7 +632,7 @@ Browser Automation
 <tr>
 <td width="112" align="center" valign="middle">
 
-<img src="./logos/crescent.jpg" width="88" alt="BSA Crescent Institute Logo"/>
+<img src="./images.jpg" width="88" alt="BSA Crescent Institute Logo"/>
 
 </td>
 <td valign="middle">
