@@ -643,33 +643,44 @@ Browser Automation
 - Achievers Dialogue · British Council
 - Fundamentals of AI · Great Learning
 
----
-
 ## Contact
 
 <div align="center">
-
-<h3>Let's build something together.</h3>
-
-<sub>Open to collaborations and meaningful opportunities.</sub>
-
-<br/><br/>
-
-<a href="https://www.alraiyan.me/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=safari&amp;logoColor=58A6FF" height="30" alt="Portfolio"/></a>
+<table>
+<tr>
+<td align="center">
+🔴 &nbsp; 🟡 &nbsp; 🟢 &nbsp; <code>connect.tsx</code>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/●_OPEN_TO_COLLABORATION-187C49?style=flat-square" alt="Open to Collaboration"/>
+<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1500&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=400&amp;height=42&amp;lines=Let's+build+something+great.;Ideas.+Code.+Collaboration." alt="Animated Contact Heading"/>
+<br/>
+<sub>Open to meaningful collaborations and opportunities.</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://www.alraiyan.me/"><img src="https://img.shields.io/badge/Portfolio-21262D?style=for-the-badge&amp;logo=safari&amp;logoColor=58A6FF" height="28" alt="Portfolio"/></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/raiyan-b-73b0082ba/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=64D2FF" height="30" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/raiyan-b-73b0082ba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="28" alt="LinkedIn"/></a>
 &nbsp;
-<a href="mailto:alraiyan03@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" height="30" alt="Email"/></a>
+<a href="mailto:alraiyan03@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" height="28" alt="Email"/></a>
 &nbsp;
-<a href="https://www.alraiyan.me/raiyan-remue.pdf"><img src="https://img.shields.io/badge/Resume-161B22?style=for-the-badge&amp;logo=readme&amp;logoColor=30D158" height="30" alt="Resume"/></a>
+<a href="https://www.alraiyan.me/raiyan-remue.pdf"><img src="https://img.shields.io/badge/Resume-187C49?style=for-the-badge" height="28" alt="Resume"/></a>
+</td>
+</tr>
+<tr>
+<td align="center">
+<sub>Design thoughtfully. Develop reliably. Build with purpose.</sub>
+</td>
+</tr>
+</table>
 
-<br/><br/>
-
-**Design thoughtfully. Develop reliably. Build with purpose.**
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0%3A5E5CE6%2C50%3A0A84FF%2C100%3A64D2FF" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=70&amp;section=footer&amp;color=0:5E5CE6,50:0A84FF,100:64D2FF" width="100%" alt="Footer"/>
 
 </div>
+
 
